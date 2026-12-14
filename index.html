@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linux Masterclass — Avaliação Volume 01</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+  <!-- ===== TELA INICIAL ===== -->
+  <section id="home" class="screen active">
+    <div class="container">
+      <header class="brand">
+        <div class="brand-line"></div>
+        <h1>LINUX MASTERCLASS</h1>
+        <p class="volume">Avaliação de conhecimentos — Volume 01</p>
+        <p class="subtitle">Teste seus conhecimentos sobre Linux, terminal e fundamentos de cibersegurança.</p>
+      </header>
+
+      <div class="info-card">
+        <ul class="info-list">
+          <li><strong>Produto:</strong> Linux Masterclass</li>
+          <li><strong>Autor:</strong> Marreiros.Dev</li>
+          <li><strong>Volume:</strong> 01 — Introdução ao Linux e primeiros comandos</li>
+          <li><strong>Questões:</strong> 10</li>
+          <li><strong>Tempo estimado:</strong> 10 minutos</li>
+        </ul>
+
+        <div class="instructions">
+          <h3>Instruções</h3>
+          <ul>
+            <li>A avaliação é baseada no e-book Volume 01.</li>
+            <li>Algumas questões possuem apenas uma resposta correta.</li>
+            <li>Outras podem exigir múltiplas respostas.</li>
+            <li>O resultado será apresentado ao final.</li>
+            <li>Não é necessário cadastro, login ou e-mail.</li>
+          </ul>
+        </div>
+
+        <button id="start-btn" class="btn-primary">INICIAR AVALIAÇÃO</button>
+      </div>
+
+      <footer class="brand-footer">
+        <p>Linux Masterclass &middot; Marreiros.Dev</p>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ===== TELA DO QUIZ ===== -->
+  <section id="quiz" class="screen hidden">
+    <div class="container">
+      <header class="quiz-header">
+        <div class="progress-wrap">
+          <span class="progress-text" id="progress-text">Questão <span id="current-q">1</span> de 10</span>
+          <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        </div>
+        <div class="quiz-brand">Linux Masterclass · Vol. 01</div>
+      </header>
+
+      <div class="quiz-card" id="quiz-card">
+        <!-- Questões injetadas via JS -->
+      </div>
+
+      <footer class="quiz-footer" id="quiz-footer">
+        <button id="prev-btn" class="btn-secondary hidden">ANTERIOR</button>
+        <button id="next-btn" class="btn-primary" disabled>PRÓXIMA</button>
+        <button id="finish-btn" class="btn-danger hidden">FINALIZAR AVALIAÇÃO</button>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ===== TELA DE RESULTADO ===== -->
+  <section id="result" class="screen hidden">
+    <div class="container">
+      <header class="result-header">
+        <h2>Resultado da Avaliação</h2>
+      </header>
+
+      <div class="score-card">
+        <div class="score-big" id="score-big">0</div>
+        <div class="score-label">de 100 pontos</div>
+        <div class="percent" id="percent">0%</div>
+        <div class="classification" id="classification">—</div>
+      </div>
+
+      <div class="review-list" id="review-list">
+        <!-- Revisão das questões injetada via JS -->
+      </div>
+
+      <footer class="result-footer">
+        <button id="restart-btn" class="btn-primary">FAZER NOVAMENTE</button>
+      </footer>
+    </div>
+  </section>
+
+  <script src="assets/questions.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>
